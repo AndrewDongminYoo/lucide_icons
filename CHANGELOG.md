@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.84.0 - 2026-11-29
+
+### Added
+
+- Updated icon set to lucide-static@1.84.0.
+- New icons: `baseball`, `basketball`, `beachBall`, `bowling`, `football`, `footballHelmet`, `golfBall`, `iceHockey`, `iceSkate`, `shuttlecock`, `tableTennis`, `tennisBall`.
+
 ## 1.83.0 - 2026-11-28
 
 ### Added

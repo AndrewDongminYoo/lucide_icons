@@ -1,13 +1,13 @@
 @font-face {
   font-family: "lucide";
-  src: url("lucide.eot?t=1795846114051"); /* IE9*/
+  src: url("lucide.eot?t=1795932422772"); /* IE9*/
   src:
-    url("lucide.eot?t=1795846114051#iefix") format("embedded-opentype")
+    url("lucide.eot?t=1795932422772#iefix") format("embedded-opentype")
       /* IE6-IE8 */,
-    url("lucide.woff2?t=1795846114051") format("woff2"),
-    url("lucide.woff?t=1795846114051") format("woff"),
-    url("lucide.ttf?t=1795846114051") format("truetype"),
-    url("lucide.svg?t=1795846114051") format("svg");
+    url("lucide.woff2?t=1795932422772") format("woff2"),
+    url("lucide.woff?t=1795932422772") format("woff"),
+    url("lucide.ttf?t=1795932422772") format("truetype"),
+    url("lucide.svg?t=1795932422772") format("svg");
 }
 
 [class^="icon-"],
@@ -661,8 +661,14 @@
 .icon-barrel::before {
   content: "\e675";
 }
+.icon-baseball::before {
+  content: "\e8ac";
+}
 .icon-baseline::before {
   content: "\e285";
+}
+.icon-basketball::before {
+  content: "\e8ad";
 }
 .icon-bath::before {
   content: "\e2ab";
@@ -690,6 +696,9 @@
 }
 .icon-battery::before {
   content: "\e053";
+}
+.icon-beach-ball::before {
+  content: "\e8ae";
 }
 .icon-beaker::before {
   content: "\e058";
@@ -966,6 +975,9 @@
 }
 .icon-bowl-chopsticks::before {
   content: "\e897";
+}
+.icon-bowling::before {
+  content: "\e8af";
 }
 .icon-box-dashed::before {
   content: "\e87b";
@@ -3025,6 +3037,12 @@
 .icon-folders::before {
   content: "\e33f";
 }
+.icon-football-helmet::before {
+  content: "\e8b0";
+}
+.icon-football::before {
+  content: "\e8b1";
+}
 .icon-footprints::before {
   content: "\e3b9";
 }
@@ -3228,6 +3246,9 @@
 }
 .icon-goal::before {
   content: "\e4a5";
+}
+.icon-golf-ball::before {
+  content: "\e8b2";
 }
 .icon-gpu::before {
   content: "\e66a";
@@ -3540,6 +3561,12 @@
 }
 .icon-ice-cream::before {
   content: "\e353";
+}
+.icon-ice-hockey::before {
+  content: "\e7c1";
+}
+.icon-ice-skate::before {
+  content: "\e8b3";
 }
 .icon-id-card-lanyard::before {
   content: "\e670";
@@ -5722,6 +5749,9 @@
 .icon-shuffle::before {
   content: "\e15e";
 }
+.icon-shuttlecock::before {
+  content: "\e8b4";
+}
 .icon-sidebar-close::before {
   content: "\e21c";
 }
@@ -6541,6 +6571,9 @@
 .icon-table-rows-split::before {
   content: "\e5ca";
 }
+.icon-table-tennis::before {
+  content: "\e8b5";
+}
 .icon-table::before {
   content: "\e17d";
 }
@@ -6588,6 +6621,9 @@
 }
 .icon-telescope::before {
   content: "\e5c5";
+}
+.icon-tennis-ball::before {
+  content: "\e8b6";
 }
 .icon-tent-tree::before {
   content: "\e53b";
