@@ -1,13 +1,13 @@
 @font-face {
   font-family: "lucide";
-  src: url("lucide.eot?t=1795932422772"); /* IE9*/
+  src: url("lucide.eot?t=1796105423340"); /* IE9*/
   src:
-    url("lucide.eot?t=1795932422772#iefix") format("embedded-opentype")
+    url("lucide.eot?t=1796105423340#iefix") format("embedded-opentype")
       /* IE6-IE8 */,
-    url("lucide.woff2?t=1795932422772") format("woff2"),
-    url("lucide.woff?t=1795932422772") format("woff"),
-    url("lucide.ttf?t=1795932422772") format("truetype"),
-    url("lucide.svg?t=1795932422772") format("svg");
+    url("lucide.woff2?t=1796105423340") format("woff2"),
+    url("lucide.woff?t=1796105423340") format("woff"),
+    url("lucide.ttf?t=1796105423340") format("truetype"),
+    url("lucide.svg?t=1796105423340") format("svg");
 }
 
 [class^="icon-"],
@@ -202,6 +202,9 @@
 .icon-app-window-mac-plus::before {
   content: "\e887";
 }
+.icon-app-window-mac-x::before {
+  content: "\e8b7";
+}
 .icon-app-window-mac::before {
   content: "\e5d2";
 }
@@ -210,6 +213,9 @@
 }
 .icon-app-window-plus::before {
   content: "\e889";
+}
+.icon-app-window-x::before {
+  content: "\e8b8";
 }
 .icon-app-window::before {
   content: "\e426";
@@ -1747,6 +1753,9 @@
 .icon-circle-letter-z::before {
   content: "\e7eb";
 }
+.icon-circle-list::before {
+  content: "\e8b9";
+}
 .icon-circle-minus::before {
   content: "\e07e";
 }
@@ -2325,6 +2334,9 @@
 }
 .icon-disc::before {
   content: "\e0af";
+}
+.icon-display-port::before {
+  content: "\e8ba";
 }
 .icon-divide-circle::before {
   content: "\e07d";
@@ -3964,6 +3976,24 @@
 .icon-link-2::before {
   content: "\e103";
 }
+.icon-link-broken::before {
+  content: "\e19c";
+}
+.icon-link-horizontal-broken::before {
+  content: "\e19d";
+}
+.icon-link-horizontal-off::before {
+  content: "\e104";
+}
+.icon-link-horizontal::before {
+  content: "\e103";
+}
+.icon-link-interlocked::before {
+  content: "\e8bb";
+}
+.icon-link-off::before {
+  content: "\e8bc";
+}
 .icon-link::before {
   content: "\e102";
 }
@@ -4960,8 +4990,50 @@
 .icon-perfume-bottle::before {
   content: "\e7ae";
 }
+.icon-person-arms-spread::before {
+  content: "\e21e";
+}
+.icon-person-cycling::before {
+  content: "\e1d2";
+}
+.icon-person-ellipse::before {
+  content: "\e8bd";
+}
+.icon-person-height::before {
+  content: "\e8be";
+}
+.icon-person-running::before {
+  content: "\e8bf";
+}
+.icon-person-sitting::before {
+  content: "\e8c0";
+}
 .icon-person-standing::before {
   content: "\e21e";
+}
+.icon-person-swimming::before {
+  content: "\e8c1";
+}
+.icon-person-walking-cane::before {
+  content: "\e8c2";
+}
+.icon-person-walking-stick::before {
+  content: "\e8c3";
+}
+.icon-person-walking::before {
+  content: "\e8c4";
+}
+.icon-person-wheelchair-mobility::before {
+  content: "\e297";
+}
+.icon-person-wheelchair::before {
+  content: "\e8c5";
+}
+.icon-person::before {
+  content: "\e8c6";
+}
+.icon-persons-holding-hands::before {
+  content: "\e8c7";
 }
 .icon-phi::before {
   content: "\e71c";
@@ -6216,6 +6288,9 @@
 }
 .icon-square-library::before {
   content: "\e54f";
+}
+.icon-square-list::before {
+  content: "\e8c8";
 }
 .icon-square-m::before {
   content: "\e503";

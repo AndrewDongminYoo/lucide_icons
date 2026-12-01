@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.85.0 - 2026-12-01
+
+### Added
+
+- Updated icon set to lucide-static@1.85.0.
+- New icons: `appWindowMacX`, `appWindowX`, `circleList`, `displayPort`, `linkBroken`, `linkHorizontal`, `linkHorizontalBroken`, `linkHorizontalOff`, `linkInterlocked`, `linkOff`, `person`, `personArmsSpread`, `personCycling`, `personEllipse`, `personHeight`, `personRunning`, `personSitting`, `personSwimming`, `personWalking`, `personWalkingCane`, `personWalkingStick`, `personWheelchair`, `personWheelchairMobility`, `personsHoldingHands`, `squareList`.
+
 ## 1.84.0 - 2026-11-29
 
 ### Added
