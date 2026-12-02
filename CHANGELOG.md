@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.86.0 - 2026-12-02
+
+### Added
+
+- Updated icon set to lucide-static@1.86.0.
+- New icons: `searchSparkles`.
+
 ## 1.85.0 - 2026-12-01
 
 ### Added
