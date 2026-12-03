@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.87.0 - 2026-12-03
+
+### Added
+
+- Updated icon set to lucide-static@1.87.0.
+- New icons: `bugStop`, `bugX`, `gridLines`, `gridLinesHorizontal`, `gridLinesVertical`, `handsFolded`, `housePlusCenter`, `navigationVertical`, `navigationVerticalOff`, `rectangleVerticalArrowDown`, `userRoundStethoscope`.
+
 ## 1.86.0 - 2026-12-02
 
 ### Added

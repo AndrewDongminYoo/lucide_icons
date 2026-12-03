@@ -1,13 +1,13 @@
 @font-face {
   font-family: "lucide";
-  src: url("lucide.eot?t=1796191802292"); /* IE9*/
+  src: url("lucide.eot?t=1796278252068"); /* IE9*/
   src:
-    url("lucide.eot?t=1796191802292#iefix") format("embedded-opentype")
+    url("lucide.eot?t=1796278252068#iefix") format("embedded-opentype")
       /* IE6-IE8 */,
-    url("lucide.woff2?t=1796191802292") format("woff2"),
-    url("lucide.woff?t=1796191802292") format("woff"),
-    url("lucide.ttf?t=1796191802292") format("truetype"),
-    url("lucide.svg?t=1796191802292") format("svg");
+    url("lucide.woff2?t=1796278252068") format("woff2"),
+    url("lucide.woff?t=1796278252068") format("woff"),
+    url("lucide.ttf?t=1796278252068") format("truetype"),
+    url("lucide.svg?t=1796278252068") format("svg");
 }
 
 [class^="icon-"],
@@ -1077,6 +1077,12 @@
 }
 .icon-bug-play::before {
   content: "\e50e";
+}
+.icon-bug-stop::before {
+  content: "\e8ca";
+}
+.icon-bug-x::before {
+  content: "\e8cb";
 }
 .icon-bug::before {
   content: "\e20c";
@@ -3328,6 +3334,15 @@
 .icon-grid-3x3::before {
   content: "\e0e9";
 }
+.icon-grid-lines-horizontal::before {
+  content: "\e8cc";
+}
+.icon-grid-lines-vertical::before {
+  content: "\e8cd";
+}
+.icon-grid-lines::before {
+  content: "\e8ce";
+}
 .icon-grid::before {
   content: "\e0e9";
 }
@@ -3396,6 +3411,9 @@
 }
 .icon-handle-bottom-right::before {
   content: "\e79d";
+}
+.icon-hands-folded::before {
+  content: "\e8cf";
 }
 .icon-handshake::before {
   content: "\e5c0";
@@ -3549,6 +3567,9 @@
 }
 .icon-house-plug::before {
   content: "\e5f0";
+}
+.icon-house-plus-center::before {
+  content: "\e8d0";
 }
 .icon-house-plus::before {
   content: "\e5f1";
@@ -4663,6 +4684,12 @@
 .icon-navigation-off::before {
   content: "\e2a8";
 }
+.icon-navigation-vertical-off::before {
+  content: "\e2a7";
+}
+.icon-navigation-vertical::before {
+  content: "\e124";
+}
 .icon-navigation::before {
   content: "\e123";
 }
@@ -5337,6 +5364,9 @@
 }
 .icon-rectangle-landscape-play::before {
   content: "\e880";
+}
+.icon-rectangle-vertical-arrow-down::before {
+  content: "\e8d1";
 }
 .icon-rectangle-vertical::before {
   content: "\e377";
@@ -7149,6 +7179,9 @@
 }
 .icon-user-round-star::before {
   content: "\e7a2";
+}
+.icon-user-round-stethoscope::before {
+  content: "\e8d2";
 }
 .icon-user-round-x::before {
   content: "\e46d";
