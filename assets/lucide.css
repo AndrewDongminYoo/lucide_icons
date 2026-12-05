@@ -1,13 +1,13 @@
 @font-face {
   font-family: "lucide";
-  src: url("lucide.eot?t=1796278252068"); /* IE9*/
+  src: url("lucide.eot?t=1796450855846"); /* IE9*/
   src:
-    url("lucide.eot?t=1796278252068#iefix") format("embedded-opentype")
+    url("lucide.eot?t=1796450855846#iefix") format("embedded-opentype")
       /* IE6-IE8 */,
-    url("lucide.woff2?t=1796278252068") format("woff2"),
-    url("lucide.woff?t=1796278252068") format("woff"),
-    url("lucide.ttf?t=1796278252068") format("truetype"),
-    url("lucide.svg?t=1796278252068") format("svg");
+    url("lucide.woff2?t=1796450855846") format("woff2"),
+    url("lucide.woff?t=1796450855846") format("woff"),
+    url("lucide.ttf?t=1796450855846") format("truetype"),
+    url("lucide.svg?t=1796450855846") format("svg");
 }
 
 [class^="icon-"],
@@ -1180,6 +1180,9 @@
 .icon-calendar-range::before {
   content: "\e2bd";
 }
+.icon-calendar-rss::before {
+  content: "\e8d3";
+}
 .icon-calendar-search::before {
   content: "\e306";
 }
@@ -1197,6 +1200,12 @@
 }
 .icon-calendars::before {
   content: "\e6a7";
+}
+.icon-camcorder-off::before {
+  content: "\e8d4";
+}
+.icon-camcorder::before {
+  content: "\e8d5";
 }
 .icon-camera-off::before {
   content: "\e065";
@@ -3609,6 +3618,9 @@
 }
 .icon-image-down::before {
   content: "\e53c";
+}
+.icon-image-exclamation-point::before {
+  content: "\e8d6";
 }
 .icon-image-minus::before {
   content: "\e1f6";
