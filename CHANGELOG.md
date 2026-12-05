@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.88.0 - 2026-12-05
+
+### Added
+
+- Updated icon set to lucide-static@1.88.0.
+- New icons: `calendarRss`, `camcorder`, `camcorderOff`, `imageExclamationPoint`.
+
 ## 1.87.0 - 2026-12-03
 
 ### Added
