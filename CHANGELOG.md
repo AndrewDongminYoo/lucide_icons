@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.89.0 - 2026-12-08
+
+### Added
+
+- Updated icon set to lucide-static@1.89.0.
+
 ## 1.88.0 - 2026-12-05
 
 ### Added
