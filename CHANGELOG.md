@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.91.0 - 2026-12-12
+
+### Added
+
+- Updated icon set to lucide-static@1.91.0.
+- New icons: `bigWave`, `houseCrackGround`, `volcano`.
+
 ## 1.90.0 - 2026-12-11
 
 ### Added
