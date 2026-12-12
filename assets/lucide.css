@@ -1,13 +1,13 @@
 @font-face {
   font-family: "lucide";
-  src: url("lucide.eot?t=1796969463783"); /* IE9*/
+  src: url("lucide.eot?t=1797055682912"); /* IE9*/
   src:
-    url("lucide.eot?t=1796969463783#iefix") format("embedded-opentype")
+    url("lucide.eot?t=1797055682912#iefix") format("embedded-opentype")
       /* IE6-IE8 */,
-    url("lucide.woff2?t=1796969463783") format("woff2"),
-    url("lucide.woff?t=1796969463783") format("woff"),
-    url("lucide.ttf?t=1796969463783") format("truetype"),
-    url("lucide.svg?t=1796969463783") format("svg");
+    url("lucide.woff2?t=1797055682912") format("woff2"),
+    url("lucide.woff?t=1797055682912") format("woff"),
+    url("lucide.ttf?t=1797055682912") format("truetype"),
+    url("lucide.svg?t=1797055682912") format("svg");
 }
 
 [class^="icon-"],
@@ -783,6 +783,9 @@
 }
 .icon-biceps-flexed::before {
   content: "\e5eb";
+}
+.icon-big-wave::before {
+  content: "\e8d7";
 }
 .icon-bike::before {
   content: "\e1d2";
@@ -3570,6 +3573,9 @@
 }
 .icon-house-cog::before {
   content: "\e788";
+}
+.icon-house-crack-ground::before {
+  content: "\e8d8";
 }
 .icon-house-heart::before {
   content: "\e695";
@@ -7305,6 +7311,9 @@
 }
 .icon-voicemail::before {
   content: "\e1a8";
+}
+.icon-volcano::before {
+  content: "\e8d9";
 }
 .icon-volleyball::before {
   content: "\e62f";
