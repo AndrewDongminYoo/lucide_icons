@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.92.0 - 2026-12-15
+
+### Added
+
+- Updated icon set to lucide-static@1.92.0.
+- New icons: `circleDollarSignOff`, `circleSmallOff`, `circlesSmall`, `clockX`, `duck`, `folderBox`, `hammerBallPeen`, `shieldArrowRightEnter`, `tableDictionary`, `trowel`, `userQuestionMark`, `userRoundQuestionMark`, `wardrobe`.
+
 ## 1.91.0 - 2026-12-12
 
 ### Added
