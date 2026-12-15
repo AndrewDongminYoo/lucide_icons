@@ -1,13 +1,13 @@
 @font-face {
   font-family: "lucide";
-  src: url("lucide.eot?t=1797055682912"); /* IE9*/
+  src: url("lucide.eot?t=1797314930144"); /* IE9*/
   src:
-    url("lucide.eot?t=1797055682912#iefix") format("embedded-opentype")
+    url("lucide.eot?t=1797314930144#iefix") format("embedded-opentype")
       /* IE6-IE8 */,
-    url("lucide.woff2?t=1797055682912") format("woff2"),
-    url("lucide.woff?t=1797055682912") format("woff"),
-    url("lucide.ttf?t=1797055682912") format("truetype"),
-    url("lucide.svg?t=1797055682912") format("svg");
+    url("lucide.woff2?t=1797314930144") format("woff2"),
+    url("lucide.woff?t=1797314930144") format("woff"),
+    url("lucide.ttf?t=1797314930144") format("truetype"),
+    url("lucide.svg?t=1797314930144") format("svg");
 }
 
 [class^="icon-"],
@@ -1651,6 +1651,9 @@
 .icon-circle-divide::before {
   content: "\e07d";
 }
+.icon-circle-dollar-sign-off::before {
+  content: "\e8da";
+}
 .icon-circle-dollar-sign::before {
   content: "\e47d";
 }
@@ -1822,6 +1825,9 @@
 .icon-circle-slashed::before {
   content: "\e213";
 }
+.icon-circle-small-off::before {
+  content: "\e8db";
+}
 .icon-circle-small::before {
   content: "\e640";
 }
@@ -1845,6 +1851,9 @@
 }
 .icon-circle::before {
   content: "\e076";
+}
+.icon-circles-small::before {
+  content: "\e8dc";
 }
 .icon-circuit-board::before {
   content: "\e403";
@@ -1968,6 +1977,9 @@
 }
 .icon-clock-plus::before {
   content: "\e667";
+}
+.icon-clock-x::before {
+  content: "\e8dd";
 }
 .icon-clock::before {
   content: "\e087";
@@ -2445,6 +2457,9 @@
 }
 .icon-drumstick::before {
   content: "\e25b";
+}
+.icon-duck::before {
+  content: "\e8de";
 }
 .icon-dumbbell::before {
   content: "\e3a1";
@@ -2959,6 +2974,9 @@
 .icon-folder-bookmark::before {
   content: "\e6f1";
 }
+.icon-folder-box::before {
+  content: "\e8df";
+}
 .icon-folder-check::before {
   content: "\e32e";
 }
@@ -3387,6 +3405,9 @@
 }
 .icon-hamburger::before {
   content: "\e665";
+}
+.icon-hammer-ball-peen::before {
+  content: "\e8e0";
 }
 .icon-hammer::before {
   content: "\e0ec";
@@ -5764,6 +5785,9 @@
 .icon-shield-alert::before {
   content: "\e1fe";
 }
+.icon-shield-arrow-right-enter::before {
+  content: "\e8e1";
+}
 .icon-shield-ban::before {
   content: "\e159";
 }
@@ -6688,6 +6712,9 @@
 .icon-table-config::before {
   content: "\e661";
 }
+.icon-table-dictionary::before {
+  content: "\e8e2";
+}
 .icon-table-of-contents::before {
   content: "\e61e";
 }
@@ -7018,6 +7045,9 @@
 .icon-trophy::before {
   content: "\e373";
 }
+.icon-trowel::before {
+  content: "\e8e3";
+}
 .icon-truck-electric::before {
   content: "\e65f";
 }
@@ -7159,6 +7189,9 @@
 .icon-user-plus::before {
   content: "\e1a2";
 }
+.icon-user-question-mark::before {
+  content: "\e8e4";
+}
 .icon-user-round-arrow-left::before {
   content: "\e714";
 }
@@ -7188,6 +7221,9 @@
 }
 .icon-user-round-plus::before {
   content: "\e46c";
+}
+.icon-user-round-question-mark::before {
+  content: "\e8e5";
 }
 .icon-user-round-search::before {
   content: "\e578";
@@ -7359,6 +7395,9 @@
 }
 .icon-wand::before {
   content: "\e246";
+}
+.icon-wardrobe::before {
+  content: "\e8e6";
 }
 .icon-warehouse-waves::before {
   content: "\e878";
