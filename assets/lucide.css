@@ -1,13 +1,13 @@
 @font-face {
   font-family: "lucide";
-  src: url("lucide.eot?t=1797314930144"); /* IE9*/
+  src: url("lucide.eot?t=1797401268341"); /* IE9*/
   src:
-    url("lucide.eot?t=1797314930144#iefix") format("embedded-opentype")
+    url("lucide.eot?t=1797401268341#iefix") format("embedded-opentype")
       /* IE6-IE8 */,
-    url("lucide.woff2?t=1797314930144") format("woff2"),
-    url("lucide.woff?t=1797314930144") format("woff"),
-    url("lucide.ttf?t=1797314930144") format("truetype"),
-    url("lucide.svg?t=1797314930144") format("svg");
+    url("lucide.woff2?t=1797401268341") format("woff2"),
+    url("lucide.woff?t=1797401268341") format("woff"),
+    url("lucide.ttf?t=1797401268341") format("truetype"),
+    url("lucide.svg?t=1797401268341") format("svg");
 }
 
 [class^="icon-"],
@@ -3882,6 +3882,9 @@
 }
 .icon-leafy-green::before {
   content: "\e46f";
+}
+.icon-leather::before {
+  content: "\e8e7";
 }
 .icon-lectern::before {
   content: "\e5e9";
