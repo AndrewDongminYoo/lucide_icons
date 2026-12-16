@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.93.0 - 2026-12-16
+
+### Added
+
+- Updated icon set to lucide-static@1.93.0.
+- New icons: `leather`.
+
 ## 1.92.0 - 2026-12-15
 
 ### Added
