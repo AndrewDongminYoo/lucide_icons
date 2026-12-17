@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.94.0 - 2026-12-17
+
+### Added
+
+- Updated icon set to lucide-static@1.94.0.
+- New icons: `eggCrack`.
+
 ## 1.93.0 - 2026-12-16
 
 ### Added
