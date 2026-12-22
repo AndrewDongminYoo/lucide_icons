@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.95.0 - 2026-12-22
+
+### Added
+
+- Updated icon set to lucide-static@1.95.0.
+- New icons: `laptopMinimalOff`, `laptopMinimalX`, `leatherOff`, `parallelogram`, `searchPlus`.
+
 ## 1.94.0 - 2026-12-17
 
 ### Added

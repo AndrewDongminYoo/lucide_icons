@@ -1,13 +1,13 @@
 @font-face {
   font-family: "lucide";
-  src: url("lucide.eot?t=1797487645850"); /* IE9*/
+  src: url("lucide.eot?t=1797919678828"); /* IE9*/
   src:
-    url("lucide.eot?t=1797487645850#iefix") format("embedded-opentype")
+    url("lucide.eot?t=1797919678828#iefix") format("embedded-opentype")
       /* IE6-IE8 */,
-    url("lucide.woff2?t=1797487645850") format("woff2"),
-    url("lucide.woff?t=1797487645850") format("woff"),
-    url("lucide.ttf?t=1797487645850") format("truetype"),
-    url("lucide.svg?t=1797487645850") format("svg");
+    url("lucide.woff2?t=1797919678828") format("woff2"),
+    url("lucide.woff?t=1797919678828") format("woff"),
+    url("lucide.ttf?t=1797919678828") format("truetype"),
+    url("lucide.svg?t=1797919678828") format("svg");
 }
 
 [class^="icon-"],
@@ -3799,6 +3799,12 @@
 .icon-laptop-minimal-check::before {
   content: "\e632";
 }
+.icon-laptop-minimal-off::before {
+  content: "\e8e9";
+}
+.icon-laptop-minimal-x::before {
+  content: "\e8ea";
+}
 .icon-laptop-minimal::before {
   content: "\e1d8";
 }
@@ -3885,6 +3891,9 @@
 }
 .icon-leafy-green::before {
   content: "\e46f";
+}
+.icon-leather-off::before {
+  content: "\e8eb";
 }
 .icon-leather::before {
   content: "\e8e7";
@@ -4969,6 +4978,9 @@
 .icon-paperclip::before {
   content: "\e12d";
 }
+.icon-parallelogram::before {
+  content: "\e8ec";
+}
 .icon-parasol::before {
   content: "\e6fd";
 }
@@ -5712,6 +5724,9 @@
 }
 .icon-search-exclamation-point::before {
   content: "\e6e7";
+}
+.icon-search-plus::before {
+  content: "\e8ed";
 }
 .icon-search-slash::before {
   content: "\e4ac";
