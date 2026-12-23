@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.96.0 - 2026-12-23
+
+### Added
+
+- Updated icon set to lucide-static@1.96.0.
+- New icons: `badgeOff`, `calendarDayFirst`, `calendarDayLast`, `calendarDot`, `carPlug`, `carZap`, `tagCog`, `userClock`.
+
 ## 1.95.0 - 2026-12-22
 
 ### Added
