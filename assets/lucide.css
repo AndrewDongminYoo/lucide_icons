@@ -1,13 +1,13 @@
 @font-face {
   font-family: "lucide";
-  src: url("lucide.eot?t=1797919678828"); /* IE9*/
+  src: url("lucide.eot?t=1798006152771"); /* IE9*/
   src:
-    url("lucide.eot?t=1797919678828#iefix") format("embedded-opentype")
+    url("lucide.eot?t=1798006152771#iefix") format("embedded-opentype")
       /* IE6-IE8 */,
-    url("lucide.woff2?t=1797919678828") format("woff2"),
-    url("lucide.woff?t=1797919678828") format("woff"),
-    url("lucide.ttf?t=1797919678828") format("truetype"),
-    url("lucide.svg?t=1797919678828") format("svg");
+    url("lucide.woff2?t=1798006152771") format("woff2"),
+    url("lucide.woff?t=1798006152771") format("woff"),
+    url("lucide.ttf?t=1798006152771") format("truetype"),
+    url("lucide.svg?t=1798006152771") format("svg");
 }
 
 [class^="icon-"],
@@ -573,6 +573,9 @@
 }
 .icon-badge-minus::before {
   content: "\e478";
+}
+.icon-badge-off::before {
+  content: "\e8ee";
 }
 .icon-badge-percent::before {
   content: "\e479";
@@ -1156,8 +1159,17 @@
 .icon-calendar-cog::before {
   content: "\e5ed";
 }
+.icon-calendar-day-first::before {
+  content: "\e8ef";
+}
+.icon-calendar-day-last::before {
+  content: "\e8f0";
+}
 .icon-calendar-days::before {
   content: "\e2b9";
+}
+.icon-calendar-dot::before {
+  content: "\e8f1";
 }
 .icon-calendar-fold::before {
   content: "\e5b4";
@@ -1255,8 +1267,14 @@
 .icon-car-front::before {
   content: "\e4fd";
 }
+.icon-car-plug::before {
+  content: "\e8f2";
+}
 .icon-car-taxi-front::before {
   content: "\e4fe";
+}
+.icon-car-zap::before {
+  content: "\e8f3";
 }
 .icon-car::before {
   content: "\e1d5";
@@ -6760,6 +6778,9 @@
 .icon-tablets::before {
   content: "\e3be";
 }
+.icon-tag-cog::before {
+  content: "\e8f4";
+}
 .icon-tag-plus::before {
   content: "\e712";
 }
@@ -7176,6 +7197,9 @@
 }
 .icon-user-circle::before {
   content: "\e461";
+}
+.icon-user-clock::before {
+  content: "\e8f5";
 }
 .icon-user-cog-2::before {
   content: "\e46a";
