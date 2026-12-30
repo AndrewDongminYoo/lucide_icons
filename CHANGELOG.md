@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.97.0 - 2026-12-30
+
+### Added
+
+- Updated icon set to lucide-static@1.97.0.
+- New icons: `trashRotateCcw`, `usersPlus`, `usersRoundPlus`.
+
 ## 1.96.0 - 2026-12-23
 
 ### Added
